@@ -17,7 +17,7 @@ All instructors and teaching assistants should review the Prework contents befor
 ### Table of Contents 
 
 
-- Module 1: [Cybersecurity 101](1-Lesson-Plans/01-Cybersecurity-101)
+- Module 1: [Cybersecurity 101](01-Cybersecurity-101)
 
 
 <!-- - Module 2: [Governance, Risk, and Compliance](1-Lesson-Plans/02-GRC)
