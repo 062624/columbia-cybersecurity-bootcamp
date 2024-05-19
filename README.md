@@ -1,17 +1,17 @@
 ##  Cybersecurity Boot Camp Curriculum
 
-<<<<<<< HEAD:v3.0-Curriculum/readme.md
+<!-- <<<<<<< HEAD:v3.0-Curriculum/readme.md
 ### ⚠️ IF YOUR CLASS STARTED ON 2.12.24 OR AFTER, PLEASE USE THE CURRICULUM IN OUR [V3.5 BRANCH](https://github.com/coding-boot-camp/cybersecurity-24weeks/tree/v3.5).⚠️
-=======
+======= -->
 ### ⚠️ Only classes that started on February 12, 2024 and after should be using this branch.⚠️
 
->>>>>>> 8766697dd88fd9e12fee782ff3b37c7f07ca4197:v3.5-Curriculum/readme.md
+<!-- >>>>>> 8766697dd88fd9e12fee782ff3b37c7f07ca4197:v3.5-Curriculum/readme.md
 
 ### Instructor and TA Pre-work
 
 All instructors and teaching assistants should review the Prework contents before leading class. 
 
-- [Teaching Staff Prework](00-Teaching-Staff-Prework)
+- [Teaching Staff Prework](00-Teaching-Staff-Prework)-->
   
 
 ### Table of Contents 
@@ -20,7 +20,7 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 1: [Cybersecurity 101](1-Lesson-Plans/01-Cybersecurity-101)
 
 
-- Module 2: [Governance, Risk, and Compliance](1-Lesson-Plans/02-GRC)
+<!-- - Module 2: [Governance, Risk, and Compliance](1-Lesson-Plans/02-GRC)
 
 - Module 3: [Introduction to Terminal and Bash](1-Lesson-Plans/03-Terminal-and-Bash)
 
@@ -60,11 +60,7 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 16: [Penetration Testing](1-Lesson-Plans/16-Pentesting-1)
 
 
-<<<<<<< HEAD:v3.0-Curriculum/readme.md
-- Module 17: [Penetration Testing 2](1-Lesson-Plans/17-Pentesting-2/)
-=======
 - Module 17: [Penetration Testing 2](1-Lesson-Plans/17-Pentesting-2)
->>>>>>> 8766697dd88fd9e12fee782ff3b37c7f07ca4197:v3.5-Curriculum/readme.md
 
 
 - Module 18: [Project 2](1-Lesson-Plans/18-Project-2/)
@@ -85,4 +81,4 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 23: [Prep Week](1-Lesson-Plans/23-Prep-Week)
   
 
-- Module 24: [Project4](1-Lesson-Plans/24-Project-4)
+- Module 24: [Project4](1-Lesson-Plans/24-Project-4) -->
