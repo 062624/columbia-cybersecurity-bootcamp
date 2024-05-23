@@ -20,9 +20,9 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 1: [Cybersecurity 101](01-Cybersecurity-101)
 
 
-<!-- - Module 2: [Governance, Risk, and Compliance](1-Lesson-Plans/02-GRC)
+- Module 2: [Governance, Risk, and Compliance](02-GRC)
 
-- Module 3: [Introduction to Terminal and Bash](1-Lesson-Plans/03-Terminal-and-Bash)
+<!-- - Module 3: [Introduction to Terminal and Bash](1-Lesson-Plans/03-Terminal-and-Bash)
 
 
 - Module 4: [Linux System Administration Fundamentals](1-Lesson-Plans/04-Linux-SysAdmin-Fundamentals)
