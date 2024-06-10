@@ -22,13 +22,13 @@ All instructors and teaching assistants should review the Prework contents befor
 
 - Module 2: [Governance, Risk, and Compliance](02-GRC)
 
-<!-- - Module 3: [Introduction to Terminal and Bash](1-Lesson-Plans/03-Terminal-and-Bash)
+- Module 3: [Introduction to Terminal and Bash](03-Terminal-and-Bash)
 
 
-- Module 4: [Linux System Administration Fundamentals](1-Lesson-Plans/04-Linux-SysAdmin-Fundamentals)
+- Module 4: [Linux System Administration Fundamentals](04-Linux-SysAdmin-Fundamentals)
 
 
-- Module 5: [Linux Archiving and Logging Data](1-Lesson-Plans/05-Archiving-and-Logging-Data)
+<!-- - Module 5: [Linux Archiving and Logging Data](1-Lesson-Plans/05-Archiving-and-Logging-Data)
 
 - Module 6: [Bash Scripting and Programming](1-Lesson-Plans/06-Bash-Scripting-and-Programming)
 
