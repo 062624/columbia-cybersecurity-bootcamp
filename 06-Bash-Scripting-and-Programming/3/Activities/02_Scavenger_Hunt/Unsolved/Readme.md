@@ -53,11 +53,7 @@ A famous hacker had created a user on the system a year ago. Find this user, cra
 
 ### flag_3:
 
-<<<<<<< HEAD:v3.0-Curriculum/1-Lesson-Plans/06-Bash-Scripting-and-Programming/3/Activities/02_Scavenger_Hunt/Unsolved/Readme.md
-Find a `log` file related to the hacker's name and a zip file with additional info.
-=======
 Find a `log` file related to the hacker's name and a `zip` file with additional info.  
->>>>>>> 8766697dd88fd9e12fee782ff3b37c7f07ca4197:v3.5-Curriculum/1-Lesson-Plans/06-Bash-Scripting-and-Programming/3/Activities/02_Scavenger_Hunt/Unsolved/Readme.md
 
 - Use a compound command to figure out the unique count of IP addresses in this log file. That number is a password.
 
