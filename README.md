@@ -28,21 +28,25 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 4: [Linux System Administration Fundamentals](04-Linux-SysAdmin-Fundamentals)
 
 
-<!-- - Module 5: [Linux Archiving and Logging Data](1-Lesson-Plans/05-Archiving-and-Logging-Data)
-
-- Module 6: [Bash Scripting and Programming](1-Lesson-Plans/06-Bash-Scripting-and-Programming)
-
-- Module 7: [Windows Administration and Hardening](1-Lesson-Plans/07-Windows-Administration-and-Hardening)
-
-- Module 8: [Networking Fundamentals](1-Lesson-Plans/08-Networking-Fundamentals)
+- Module 5: [Linux Archiving and Logging Data](05-Archiving-and-Logging-Data)
 
 
-- Module 9: [Networking Fundamentals and CTF Review](1-Lesson-Plans/09-Networking-Fundamentals-II-and-CTF-Review)
+- Module 6: [Bash Scripting and Programming](06-Bash-Scripting-and-Programming)
+
+
+- Module 7: [Windows Administration and Hardening](07-Windows-Administration-and-Hardening)
+
+
+- Module 8: [Networking Fundamentals](08-Networking-Fundamentals)
+
+
+- Module 9: [Networking Fundamentals and CTF Review](09-Networking-Fundamentals-II-and-CTF-Review)
 
 
 - Module 10: [Cryptography](1-Lesson-Plans/10-Cryptography)
 
-- Module 11: [Network Security](1-Lesson-Plans/11-Network-Security)
+
+<!-- - Module 11: [Network Security](1-Lesson-Plans/11-Network-Security)
 
 
 - Module 12: [Web Development](1-Lesson-Plans/12-Web-Development)
