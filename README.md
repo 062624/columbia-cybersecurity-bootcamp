@@ -43,13 +43,13 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 9: [Networking Fundamentals and CTF Review](09-Networking-Fundamentals-II-and-CTF-Review)
 
 
-- Module 10: [Cryptography](1-Lesson-Plans/10-Cryptography)
+- Module 10: [Cryptography](10-Cryptography)
 
 
-<!-- - Module 11: [Network Security](1-Lesson-Plans/11-Network-Security)
+- Module 11: [Network Security](11-Network-Security)
 
 
-- Module 12: [Web Development](1-Lesson-Plans/12-Web-Development)
+<!-- - Module 12: [Web Development](1-Lesson-Plans/12-Web-Development)
 
 
 - Module 13: [Cloud Security and Virtualization](1-Lesson-Plans/13-Cloud-Security)
