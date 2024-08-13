@@ -49,13 +49,13 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 11: [Network Security](11-Network-Security)
 
 
-<!-- - Module 12: [Web Development](1-Lesson-Plans/12-Web-Development)
+- Module 12: [Web Development](12-Web-Development)
 
 
-- Module 13: [Cloud Security and Virtualization](1-Lesson-Plans/13-Cloud-Security)
+- Module 13: [Cloud Security and Virtualization](13-Cloud-Security)
 
 
-- Module 14: [Project Week 1](1-Lesson-Plans/14-Project-1)
+<!-- - Module 14: [Project Week 1](1-Lesson-Plans/14-Project-1)
 
 
 - Module 15: [Web Vulnerabilities and Hardening](1-Lesson-Plans/15-Web-Vulnerabilities-and-Hardening)
