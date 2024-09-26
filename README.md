@@ -67,10 +67,10 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 17: [Penetration Testing 2](1-Lesson-Plans/17-Pentesting-2)
 
 
-<!-- - Module 18: [Project 2](1-Lesson-Plans/18-Project-2/)
+- Module 18: [Project 2](1-Lesson-Plans/18-Project-2/)
 
 
-- Module 19: [SIEMs](1-Lesson-Plans/19-SIEMs)
+<!-- - Module 19: [SIEMs](1-Lesson-Plans/19-SIEMs)
 
 
 - Module 20: [SIEMs 2](1-Lesson-Plans/20-SIEMs-2)
