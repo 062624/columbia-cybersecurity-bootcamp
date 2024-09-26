@@ -55,19 +55,19 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 13: [Cloud Security and Virtualization](13-Cloud-Security)
 
 
-- Module 14: [Project Week 1](1-Lesson-Plans/14-Project-1)
+- Module 14: [Project Week 1](14-Project-1)
 
 
-- Module 15: [Web Vulnerabilities and Hardening](1-Lesson-Plans/15-Web-Vulnerabilities-and-Hardening)
+- Module 15: [Web Vulnerabilities and Hardening](15-Web-Vulnerabilities-and-Hardening)
 
 
-- Module 16: [Penetration Testing](1-Lesson-Plans/16-Pentesting-1)
+- Module 16: [Penetration Testing](16-Pentesting-1)
 
 
-- Module 17: [Penetration Testing 2](1-Lesson-Plans/17-Pentesting-2)
+- Module 17: [Penetration Testing 2](17-Pentesting-2)
 
 
-- Module 18: [Project 2](1-Lesson-Plans/18-Project-2/)
+- Module 18: [Project 2](18-Project-2/)
 
 
 <!-- - Module 19: [SIEMs](1-Lesson-Plans/19-SIEMs)
