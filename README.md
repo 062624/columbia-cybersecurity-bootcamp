@@ -70,13 +70,13 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 18: [Project 2](18-Project-2/)
 
 
-<!-- - Module 19: [SIEMs](1-Lesson-Plans/19-SIEMs)
+- Module 19: [SIEMs](19-SIEMs)
 
 
-- Module 20: [SIEMs 2](1-Lesson-Plans/20-SIEMs-2)
+- Module 20: [SIEMs 2](20-SIEMs-2)
 
 
-- Module 21: [Digital Forensics](1-Lesson-Plans/21-Digital-Forensics)
+<!-- - Module 21: [Digital Forensics](1-Lesson-Plans/21-Digital-Forensics)
 
 
 - Module 22: [Project 3](1-Lesson-Plans/22-Project-3)
