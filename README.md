@@ -76,10 +76,10 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 20: [SIEMs 2](20-SIEMs-2)
 
 
-<!-- - Module 21: [Digital Forensics](1-Lesson-Plans/21-Digital-Forensics)
+- Module 21: [Digital Forensics](21-Digital-Forensics)
 
 
-- Module 22: [Project 3](1-Lesson-Plans/22-Project-3)
+<!-- - Module 22: [Project 3](22-Project-3)
 
 
 - Module 23: [Prep Week](1-Lesson-Plans/23-Prep-Week)
