@@ -79,10 +79,10 @@ All instructors and teaching assistants should review the Prework contents befor
 - Module 21: [Digital Forensics](21-Digital-Forensics)
 
 
-<!-- - Module 22: [Project 3](22-Project-3)
+- Module 22: [Project 3](22-Project-3)
 
 
-- Module 23: [Prep Week](1-Lesson-Plans/23-Prep-Week)
+- Module 23: [Prep Week](23-Prep-Week)
   
 
-- Module 24: [Project4](1-Lesson-Plans/24-Project-4) -->
+- Module 24: [Project4](24-Project-4)
